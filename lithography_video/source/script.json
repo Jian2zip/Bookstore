@@ -1,0 +1,13 @@
+[
+ {"scene":"q",  "text":"Have you ever wondered how billions of tiny switches fit onto a chip smaller than your fingernail?"},
+ {"scene":"title","text":"The secret is lithography and etching. First we print a pattern with light, then we carve it into silicon."},
+ {"scene":"s1", "text":"Step one: clean the silicon wafer, so not a speck of dust gets in the way."},
+ {"scene":"s23","text":"Next, we stack thin films on top: pad oxide, nitride, a hard mask, and an anti-reflective coating."},
+ {"scene":"s4", "text":"Then a light-sensitive coating called photoresist is spun on and gently baked."},
+ {"scene":"s5", "text":"Now ultraviolet light shines through a mask, like sunlight through a stencil."},
+ {"scene":"s6", "text":"A developer washes the exposed resist away, and a hard bake toughens what's left."},
+ {"scene":"s7", "text":"Etching opens the hard mask, and the resist is stripped off."},
+ {"scene":"s8", "text":"Finally, a trench is carved into the silicon, separating neighboring transistors."},
+ {"scene":"uv", "text":"Shorter light, from UV to deep UV to extreme UV, prints even smaller features."},
+ {"scene":"end","text":"Repeat this over fifty times, layer by layer, and you get a chip. Print with light, carve with chemistry!"}
+]
