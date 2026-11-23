@@ -1,0 +1,43 @@
+1
+00:00:00,600 --> 00:00:06,383
+Have you ever wondered how billions of tiny switches fit onto a chip smaller than your fingernail?
+
+2
+00:00:06,533 --> 00:00:12,934
+The secret is lithography and etching. First we print a pattern with light, then we carve it into silicon.
+
+3
+00:00:13,084 --> 00:00:17,629
+Step one: clean the silicon wafer, so not a speck of dust gets in the way.
+
+4
+00:00:17,779 --> 00:00:24,735
+Next, we stack thin films on top: pad oxide, nitride, a hard mask, and an anti-reflective coating.
+
+5
+00:00:24,885 --> 00:00:29,836
+Then a light-sensitive coating called photoresist is spun on and gently baked.
+
+6
+00:00:29,986 --> 00:00:34,595
+Now ultraviolet light shines through a mask, like sunlight through a stencil.
+
+7
+00:00:34,745 --> 00:00:39,867
+A developer washes the exposed resist away, and a hard bake toughens what's left.
+
+8
+00:00:40,017 --> 00:00:43,773
+Etching opens the hard mask, and the resist is stripped off.
+
+9
+00:00:43,923 --> 00:00:49,087
+Finally, a trench is carved into the silicon, separating neighboring transistors.
+
+10
+00:00:49,237 --> 00:00:54,550
+Shorter light, from UV to deep UV to extreme UV, prints even smaller features.
+
+11
+00:00:54,700 --> 00:01:00,845
+Repeat this over fifty times, layer by layer, and you get a chip. Print with light, carve with chemistry!
