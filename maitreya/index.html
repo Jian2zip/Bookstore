@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>誰是彌勒</title>
+<meta name="description" content="從犍陀羅菩薩到布袋和尚：彌勒形象、上生與下生信仰及其圖像題材的線上導覽。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;900&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* 敦煌壁畫傳統色：砂綠 #5F7955、石青 #7BCFA6、石綠 #206864、赭色 #955539、雌黃 #B4884D、銀硃 #D12920、緗色 #F0C239、墨色 #50616D */
+  --sha:#5F7955; --qing:#7BCFA6; --shilu:#206864; --zhe:#955539; --cihuang:#B4884D; --yinzhu:#D12920; --xiang:#F0C239; --mo:#50616D;
+  --paper:#efe6d3; --paper-2:#f7f0e2; --ink:#24221d; --muted:#50616D;
+  --card:#206864; --card-deep:#955539; --accent:#b8241c; --gold:#a27637;
+  --on-card:#fbf6ea; --on-card-muted:#f1ddb4; --line:#cdb48c;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU",serif;
+  --latin:"EB Garamond","Noto Serif TC",serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#1e221d; --paper-2:#272c26; --ink:#ece4d2; --muted:#a9b6ba;
+    --card:#1d5b57; --card-deep:#7d4630; --accent:#ec5a49; --gold:#d0a464;
+    --on-card:#f7f1e3; --on-card-muted:#f0d9a8; --line:#46503f;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#1e221d; --paper-2:#272c26; --ink:#ece4d2; --muted:#a9b6ba;
+  --card:#1d5b57; --card-deep:#7d4630; --accent:#ec5a49; --gold:#d0a464;
+  --on-card:#f7f1e3; --on-card-muted:#f0d9a8; --line:#46503f;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background-color:var(--paper);background-image:radial-gradient(circle at 20% 10%,color-mix(in srgb,var(--cihuang) 10%,transparent),transparent 45%),radial-gradient(circle at 85% 60%,color-mix(in srgb,var(--sha) 8%,transparent),transparent 40%);color:var(--ink);font-family:var(--serif);font-size:17px;line-height:1.85;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+@media (min-width:720px){.wrap{padding:0 32px}}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:16px;min-height:48px}
+.brand{font-weight:600;font-size:15px;white-space:nowrap}
+.brand span{font-family:var(--latin);color:var(--muted);font-weight:400}
+.nav{display:flex;gap:14px;overflow-x:auto;font-size:14px;margin-left:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{color:var(--muted);text-decoration:none;white-space:nowrap}
+.nav a:hover{color:var(--ink)}
+
+/* section scaffolding */
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+.eyebrow{display:flex;gap:10px;align-items:baseline;font-size:14px;color:var(--muted);letter-spacing:.06em;margin-bottom:8px}
+.eyebrow b{color:var(--ink);font-weight:600}
+.eyebrow i{font-family:var(--latin)}
+.zone-head{display:grid;grid-template-columns:auto 1fr;gap:4px 20px;align-items:center;margin-bottom:20px}
+.zone-num{font-family:var(--latin);font-size:clamp(56px,9vw,92px);line-height:.9;color:var(--zhe);grid-row:span 2}
+h1,h2,h3{line-height:1.3;margin:0}
+h2{font-size:clamp(26px,4vw,36px);font-weight:900}
+.sub{color:var(--accent);font-weight:600;font-size:clamp(16px,2.2vw,19px)}
+.sub i{font-family:var(--latin)}
+.lead{max-width:62em;margin:12px 0 0}
+p{margin:.6em 0}
+.note-small{font-size:13px;color:var(--muted)}
+sup a{font-family:var(--latin);font-size:.72em;text-decoration:none;padding:0 1px}
+
+/* cards */
+.card{background:var(--card);color:var(--on-card);padding:22px 24px}
+.card.deep{background:var(--card-deep)}
+.card{border-top:4px solid var(--cihuang)}
+.card.deep{border-top-color:var(--xiang)}
+.card h3{font-size:19px;margin-bottom:6px}
+.card .meta{color:var(--on-card-muted);font-size:13.5px;line-height:1.6;margin-bottom:10px}
+.card p{font-size:15.5px;line-height:1.85}
+.card a{color:var(--on-card-muted)}
+.card .look{font-size:14.5px}
+.card .look b{color:var(--on-card-muted);font-weight:600}
+
+/* exhibit grid */
+.works{display:grid;gap:20px;margin-top:32px}
+@media (min-width:760px){.works.two{grid-template-columns:1fr 1fr}.works.three{grid-template-columns:repeat(3,1fr)}}
+.work{display:flex;flex-direction:column}
+.work figure{margin:0;background:var(--paper-2);display:flex;align-items:flex-end;justify-content:center;padding:18px;min-height:280px}
+.work figure img{max-height:460px;width:auto;object-fit:contain;cursor:zoom-in}
+.work .card{flex:1}
+.scale{font-size:12.5px;color:var(--muted);text-align:right;margin-top:6px}
+
+/* opening question */
+#ask{padding-top:56px;background:var(--paper)}
+.ask-q{font-size:clamp(28px,5.4vw,50px);font-weight:900;line-height:1.25;margin:4px 0 8px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0 16px;align-items:end}
+.pair figure{margin:0;background:var(--paper-2);padding:16px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-height:min(62vw,460px)}
+.pair img{max-height:400px;width:auto;object-fit:contain;cursor:zoom-in}
+.pair figcaption{font-size:13.5px;color:var(--muted);margin-top:10px;text-align:center;transition:filter .5s,opacity .5s}
+.masked figcaption{filter:blur(6px);opacity:.5;user-select:none}
+.choices{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+button{font:inherit;cursor:pointer}
+.btn{border:1.5px solid var(--ink);background:transparent;color:var(--ink);padding:9px 20px;font-size:16px;font-weight:600;transition:background .2s,color .2s}
+.btn:hover,.btn[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.btn:focus-visible,.tab:focus-visible,.scene:focus-visible,.opt:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.reveal{display:none;margin-top:12px}
+.reveal.on{display:block;animation:rise .6s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.reveal.on{animation:none}html{scroll-behavior:auto}}
+.title-block{background:var(--yinzhu);color:#fff;border-left:10px solid var(--xiang);padding:28px 24px;margin:20px 0;display:grid;gap:4px}
+.title-block .t{font-size:clamp(44px,10vw,96px);font-weight:900;line-height:1.05;letter-spacing:.04em}
+.title-block .s{font-size:clamp(18px,3vw,26px);font-weight:600}
+.title-block .e{font-family:var(--latin);font-size:clamp(15px,2.2vw,19px);opacity:.92}
+.guide-qs{display:grid;gap:12px;margin-top:18px;counter-reset:q}
+@media (min-width:760px){.guide-qs{grid-template-columns:repeat(3,1fr)}}
+.guide-qs li{list-style:none;background:var(--card);color:var(--on-card);padding:16px 18px;font-size:15.5px}
+.guide-qs li::before{counter-increment:q;content:"問 " counter(q);display:block;color:var(--on-card-muted);font-size:13px;letter-spacing:.1em}
+.guide-qs{padding:0}
+
+/* three identities */
+.ident{display:grid;gap:16px;margin-top:28px;align-items:end}
+@media (min-width:760px){.ident{grid-template-columns:repeat(3,1fr)}}
+.ident .work figure{min-height:220px}
+.ident .work figure img{max-height:220px}
+
+/* 上生下生 */
+.flow{display:grid;gap:0;margin:32px 0;border:1px solid var(--line);background:var(--paper-2)}
+.tier{padding:18px 22px;display:grid;gap:4px}
+.tier h4{margin:0;font-size:18px}
+.tier .k{font-size:13px;color:var(--muted);letter-spacing:.08em}
+.tier.heaven{background:linear-gradient(180deg,color-mix(in srgb,var(--gold) 18%,transparent),transparent)}
+.arrows{display:grid;grid-template-columns:1fr 1fr;border-top:1px dashed var(--line);border-bottom:1px dashed var(--line)}
+.arrows div{padding:10px 22px;font-size:14.5px}
+.arrows div+div{border-left:1px dashed var(--line)}
+.arrows b{color:var(--accent)}
+.tabs{display:flex;gap:0;margin-top:28px;border-bottom:2px solid var(--card)}
+.tab{border:0;background:transparent;color:var(--muted);padding:10px 22px;font-size:18px;font-weight:900}
+.tab[aria-selected="true"]{background:var(--card);color:var(--on-card)}
+.panel{display:none;padding:24px 0}
+.panel.on{display:grid;gap:20px}
+@media (min-width:860px){.panel.on{grid-template-columns:1.25fr 1fr}}
+dl.facts{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:15.5px}
+dl.facts dt{color:var(--muted);white-space:nowrap}
+dl.facts dd{margin:0}
+.story{border-left:3px solid var(--accent);padding-left:16px}
+.story ol{padding-left:1.2em;margin:.4em 0}
+.story li{margin:.35em 0}
+.compare{width:100%;border-collapse:collapse;margin-top:28px;font-size:15.5px}
+.compare th,.compare td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+.compare thead th{background:var(--card);color:var(--on-card);font-weight:600}
+.compare tbody th{color:var(--muted);font-weight:600;white-space:nowrap}
+.table-scroll{overflow-x:auto}
+.pull{font-size:clamp(18px,2.6vw,22px);font-weight:600;color:var(--card);margin:24px 0 0}
+:root[data-theme="dark"] .pull{color:var(--on-card-muted)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pull{color:var(--on-card-muted)}}
+
+/* mural explorer */
+.explorer{display:grid;gap:20px;margin-top:28px}
+@media (min-width:860px){.explorer{grid-template-columns:260px 1fr}}
+.scenes{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+@media (min-width:860px){.scenes{flex-direction:column}}
+.scene{border:1px solid var(--line);background:var(--paper-2);color:var(--ink);padding:10px 14px;text-align:left;font-size:15px}
+.scene small{display:block;color:var(--muted);font-size:12.5px}
+.scene[aria-pressed="true"]{background:var(--card);color:var(--on-card);border-color:var(--card);box-shadow:inset 4px 0 0 var(--xiang)}
+.scene[aria-pressed="true"] small{color:var(--on-card-muted)}
+.stage{display:grid;gap:0;background:var(--paper-2)}
+@media (min-width:1000px){.stage{grid-template-columns:1.2fr 1fr}}
+.stage figure{margin:0;padding:16px;display:flex;align-items:center;justify-content:center}
+.stage img{max-height:440px;width:auto;object-fit:contain;cursor:zoom-in}
+.stage .card{display:flex;flex-direction:column;justify-content:center}
+.stage blockquote{margin:6px 0 10px;padding:0;font-size:17px;font-weight:600;color:var(--on-card)}
+
+/* budai quote */
+.verse{font-size:clamp(20px,3vw,26px);font-weight:900;line-height:1.7;color:var(--card-deep);margin:28px 0 4px;letter-spacing:.08em}
+:root[data-theme="dark"] .verse,:root[data-theme="dark"] .zone-num{color:var(--on-card-muted)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .verse,:root:not([data-theme="light"]) .zone-num{color:var(--on-card-muted)}}
+q.cite{font-weight:600}
+q.cite::before{content:"「"}q.cite::after{content:"」"}
+.verse-src{font-size:14px;color:var(--muted)}
+.steps{display:grid;gap:12px;margin-top:24px}
+@media (min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps div{border-top:3px solid var(--gold);padding-top:10px;font-size:15.5px}
+.steps b{display:block;font-size:17px}
+
+details.think{margin-top:20px;background:var(--card-deep);color:var(--on-card);padding:14px 20px}
+details.think summary{cursor:pointer;font-weight:600}
+details.think p{font-size:15.5px}
+
+/* chronology */
+.chrono{display:grid;gap:12px;margin-top:24px}
+.era{display:grid;grid-template-columns:1fr;gap:0}
+@media (min-width:640px){.era{grid-template-columns:170px 1fr}}
+.era h3{background:var(--card);color:var(--on-card);padding:14px 18px;font-size:18px}
+.era.text h3{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.era ul{margin:0;padding:14px 18px;list-style:none;background:var(--paper-2);font-size:15px}
+.era.text ul{background:transparent;border:1px solid var(--line);border-top:0}
+@media (min-width:640px){.era.text ul{border-top:1px solid var(--line);border-left:0}}
+.era li{margin:2px 0}
+.era li span{font-family:var(--latin);color:var(--gold);display:inline-block;min-width:6.5em}
+
+/* quiz */
+.quiz{display:grid;gap:18px;margin-top:28px}
+@media (min-width:760px){.quiz{grid-template-columns:1fr 1fr}}
+.q{background:var(--paper-2);padding:18px;display:grid;gap:10px;align-content:start}
+.q .qimg{height:180px;display:flex;justify-content:center}
+.q .qimg img{height:100%;width:auto;object-fit:contain}
+.q p.stem{margin:0;font-weight:600}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:6px 14px;font-size:15px}
+.opt.right{background:var(--shilu);color:#fff;border-color:var(--shilu)}
+.opt.wrong{background:var(--yinzhu);color:#fff;border-color:var(--yinzhu);text-decoration:line-through}
+.fb{font-size:14.5px;color:var(--muted);min-height:1.6em}
+.score{font-weight:600;margin-top:14px}
+
+/* epilogue line-up */
+.lineup{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;align-items:end;margin-top:28px;border-bottom:6px solid var(--muted);padding-bottom:0}
+.lineup figure{margin:0;display:flex;flex-direction:column;align-items:center}
+.lineup img{max-height:240px;width:auto;object-fit:contain}
+.lineup-cap{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;font-size:12.5px;color:var(--muted);margin-top:6px}
+
+/* notes */
+.notes ol{padding-left:1.6em;font-size:14.5px;line-height:1.75}
+.notes li{margin:.4em 0;overflow-wrap:anywhere}
+.biblio li,.credit-table td{overflow-wrap:anywhere}
+.nav{min-width:0}
+.notes li:target{background:color-mix(in srgb,var(--gold) 22%,transparent)}
+.notes h3{font-size:18px;margin-top:28px}
+.biblio{list-style:none;padding:0;font-size:14.5px}
+.biblio li{padding-left:2em;text-indent:-2em;margin:.35em 0}
+.credit-table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}
+.credit-table td,.credit-table th{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.backref{text-decoration:none;font-size:12px;margin-left:4px}
+
+footer{background:#1f2a26;color:#f3ecdc;padding:48px 0 56px}
+.pigments{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:24px 0 8px;max-width:640px}
+@media (min-width:640px){.pigments{grid-template-columns:repeat(8,1fr)}}
+.pigments div{font-size:12.5px;line-height:1.4;color:#d9d2c1}
+.pigments i{display:block;height:34px;border-radius:6px;margin-bottom:4px;border:1px solid rgba(255,255,255,.15)}
+.band{height:8px;background:linear-gradient(90deg,var(--sha) 0 12.5%,var(--qing) 0 25%,var(--shilu) 0 37.5%,var(--zhe) 0 50%,var(--cihuang) 0 62.5%,var(--yinzhu) 0 75%,var(--xiang) 0 87.5%,var(--mo) 0)}
+footer .ttl{font-size:30px;font-weight:900}
+footer p{color:#d9d2c1;font-size:14.5px}
+footer img{max-width:220px;margin-top:16px}
+
+/* lightbox */
+dialog#lb{border:0;padding:0;background:transparent;max-width:min(96vw,1200px);max-height:96vh}
+dialog#lb::backdrop{background:rgba(10,6,5,.88)}
+dialog#lb img{max-width:96vw;max-height:84vh;width:auto;margin:0 auto}
+dialog#lb p{color:#eee;text-align:center;font-size:14px;margin:10px 0 0}
+dialog#lb button{position:fixed;top:12px;right:16px;background:transparent;border:1px solid #ccc;color:#fff;padding:4px 12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+
+<div class="band" aria-hidden="true"></div>
+<header class="bar">
+  <div class="wrap">
+    <div class="brand">誰是彌勒 <span>Who is Maitreya?</span></div>
+    <nav class="nav" aria-label="章節">
+      <a href="#ask">提問</a><a href="#names">三種身分</a><a href="#sheng">上生與下生</a>
+      <a href="#z1">犍陀羅</a><a href="#z2">交腳與倚坐</a><a href="#z3">經變</a>
+      <a href="#z4">布袋和尚</a><a href="#z5">日常</a><a href="#chrono">年表</a><a href="#return">回到入口</a><a href="#notes">註釋</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ 入口：提問 ============ -->
+<section id="ask">
+  <div class="wrap">
+    <div class="eyebrow"><b>入口</b><i>Entrance</i></div>
+    <h1 class="ask-q">你覺得這兩件作品，<br>與同一位佛教人物有關嗎？</h1>
+    <p class="note-small">先不看說明，只憑眼睛判斷。作品名稱暫時遮蔽。</p>
+
+    <div class="pair masked" id="pair">
+      <figure>
+        <img src="img/e01-cleveland-1969-61.jpg" alt="犍陀羅灰色片岩立像，蓄小鬍子，左手提水瓶" data-cap="彌勒｜犍陀羅，約3世紀｜灰色片岩，高66.3公分｜克利夫蘭藝術博物館 1969.61" loading="eager">
+        <figcaption>彌勒｜犍陀羅，約3世紀｜高66.3公分</figcaption>
+      </figure>
+      <figure>
+        <img src="img/e09-npm-porcelain-budai.jpg" alt="米色瓷塑，光頭大耳、袒腹大笑的和尚" data-cap="仿時大彬款米色瓷布袋和尚｜晚明至清初｜高10.2公分｜國立故宮博物院 贈瓷000172">
+        <figcaption>仿時大彬款米色瓷布袋和尚｜晚明至清初｜高10.2公分</figcaption>
+      </figure>
+    </div>
+    <p class="scale">畫面非等比例：左件原高66.3公分，右件僅10.2公分。</p>
+
+    <div class="choices" role="group" aria-label="你的判斷">
+      <button class="btn" data-answer="yes" aria-pressed="false">有關</button>
+      <button class="btn" data-answer="no" aria-pressed="false">無關</button>
+      <button class="btn" data-answer="unsure" aria-pressed="false">說不準</button>
+    </div>
+
+    <div class="reveal" id="reveal" aria-live="polite">
+      <p id="reply" style="font-weight:600"></p>
+      <p>左邊這一位，從灰色片岩裡走出來：唇上兩撇小鬍子，波浪長髮挽成頂髻，左手提著一隻水瓶，神情矜持。右邊這一位，小得可以放在掌心：光頭、大耳，袒開的肚子圓得像一隻甕，笑得眼睛都瞇了。兩者相隔一千餘年，館方著錄卻都把他們與同一個名字相連——<strong>彌勒</strong>。</p>
+      <div class="title-block" role="presentation">
+        <div class="t">誰是彌勒</div>
+        <div class="s">從犍陀羅菩薩到布袋和尚</div>
+        <div class="e">Who is Maitreya? From Gandharan Bodhisattva to Budai</div>
+      </div>
+      <p>外貌顯然無法回答「為何有關」。本頁循三個問題往下走，最後再回到這兩張臉。</p>
+      <ol class="guide-qs">
+        <li>同樣叫彌勒，為何有時戴冠著瓔珞，有時披佛衣？——菩薩與佛如何區分。</li>
+        <li>彌勒住在哪裡、何時到來？——「上生」與「下生」兩種信仰方向。</li>
+        <li>一位五代的行腳僧，如何被信眾認作彌勒？——化身認同與形象的轉變。</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 一個名字，三種身分 ============ -->
+<section id="names">
+  <div class="wrap">
+    <div class="eyebrow"><b>導論</b><i>Introduction</i></div>
+    <h2>一個名字，三種身分</h2>
+    <p class="lead">彌勒（梵語 Maitreya，由 <i>maitrī</i>「慈」衍生，漢譯「慈氏」；經中或稱阿逸多 Ajita）是釋迦牟尼授記的未來佛：此刻以菩薩之身居兜率天，待時下生人間成佛。<sup><a href="#n1" id="r1">1</a></sup>兩組經典分別描述「上生」兜率天宮與「下生」龍華說法，為工匠準備了兩套圖像；五代以後，布袋和尚又在化身信仰中與彌勒相繫。</p>
+    <div class="ident">
+      <div class="work">
+        <figure><img src="img/e03-met-48-162-2.jpg" alt="北魏交腳菩薩像" data-cap="交腳菩薩像（館方定名為彌勒）｜北魏，約480–490年｜大都會藝術博物館 48.162.2" loading="lazy"></figure>
+        <div class="card"><h3>01　彌勒菩薩</h3><p>現在作為菩薩、居於兜率天的彌勒。多戴寶冠、著王者裝束與瓔珞，北朝常作交腳之姿。</p></div>
+      </div>
+      <div class="work">
+        <figure><img src="img/e04-met-26-123.jpg" alt="北魏鎏金青銅彌勒佛立像" data-cap="彌勒佛立像｜北魏太和十年（486）｜鎏金青銅，高140.3公分｜大都會藝術博物館 26.123" loading="lazy"></figure>
+        <div class="card"><h3>02　彌勒佛</h3><p>未來下生成佛、於龍華樹下說法度眾的彌勒。著佛衣、頂有肉髻，立姿或倚坐。</p></div>
+      </div>
+      <div class="work">
+        <figure><img src="img/e09-npm-porcelain-budai.jpg" alt="布袋和尚瓷塑" data-cap="仿時大彬款米色瓷布袋和尚｜晚明至清初｜國立故宮博物院 贈瓷000172" loading="lazy"></figure>
+        <div class="card deep"><h3>03　布袋和尚化身</h3><p>五代明州僧契此，臨終說偈，被信眾認作彌勒化身。袒腹、笑顏、負布袋。</p></div>
+      </div>
+    </div>
+    <p class="pull">三者是宗教身分與圖像類型的區分，並非依序取代彼此的三個歷史階段。</p>
+  </div>
+</section>
+
+<!-- ============ 上生與下生 ============ -->
+<section id="sheng">
+  <div class="wrap">
+    <div class="eyebrow"><b>經典</b><i>Scriptures</i></div>
+    <div class="zone-head">
+      <div class="zone-num">00</div>
+      <h2>上生與下生</h2>
+      <div class="sub">彌勒現在在哪裡？何時、以何種樣子到來？</div>
+    </div>
+    <p class="lead">同一尊名，對應兩組經典、兩種時間：「上生」說的是<strong>現在</strong>——彌勒以菩薩身在兜率天宮說法，信眾願命終往生其處；「下生」說的是<strong>未來</strong>——彌勒降生人間、龍華樹下成佛，信眾願屆時值遇其世。造像的分岔，始於經文的分岔。</p>
+
+    <div class="flow" aria-label="上生與下生示意">
+      <div class="tier heaven">
+        <span class="k">天上・現在</span>
+        <h4>兜率天宮（Tuṣita）</h4>
+        <span>彌勒菩薩於善法堂晝夜說法｜菩薩形、寶冠、交腳</span>
+      </div>
+      <div class="arrows">
+        <div><b>↑ 上生</b>　信眾修善、稱名、造像，命終往生兜率，親近彌勒</div>
+        <div><b>↓ 下生</b>　遙遠的未來，彌勒降生閻浮提，出家成道</div>
+      </div>
+      <div class="tier">
+        <span class="k">人間・未來</span>
+        <h4>翅頭末城・龍華樹下</h4>
+        <span>彌勒佛三會說法，人間成為淨土｜佛形、佛衣、倚坐</span>
+      </div>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="上生／下生">
+      <button class="tab" role="tab" id="tab-up" aria-controls="p-up" aria-selected="true">上生</button>
+      <button class="tab" role="tab" id="tab-down" aria-controls="p-down" aria-selected="false" tabindex="-1">下生</button>
+    </div>
+
+    <div class="panel on" id="p-up" role="tabpanel" aria-labelledby="tab-up">
+      <div class="story">
+        <h3>經中的故事：往生兜率</h3>
+        <ol>
+          <li>佛在舍衛國祇樹給孤獨園，優波離起問：<q class="cite">此阿逸多具凡夫身，未斷諸漏，此人命終當生何處？</q></li>
+          <li>佛答：<q class="cite">此人從今十二年後命終，必得往生兜率陀天上。</q>五百萬億天子以寶冠化作宮殿；大神牢度跋提發願<q class="cite">為彌勒菩薩造善法堂</q>。</li>
+          <li>彌勒於兜率陀天七寶臺摩尼殿上化生，<q class="cite">晝夜六時，常說不退轉地法輪之行</q>，度諸天子；經<q class="cite">閻浮提歲數五十六億萬歲，爾乃下生於閻浮提</q>。</li>
+          <li>佛滅度後的信眾，<q class="cite">應當繫念念佛形像，稱彌勒名</q>；造立形像、禮拜繫念者，臨終時彌勒放眉間白毫光來迎。往生者<q class="cite">亦隨彌勒下閻浮提，第一聞法</q>。<sup><a href="#n2" id="r2">2</a></sup></li>
+        </ol>
+      </div>
+      <div>
+        <dl class="facts">
+          <dt>主要經典</dt><dd>《佛說觀彌勒菩薩上生兜率天經》，劉宋沮渠京聲譯</dd>
+          <dt>救度方向</dt><dd>「我上去」：死後往生天宮，親近彌勒</dd>
+          <dt>經中形象</dt><dd>兜率天上的彌勒<q class="cite">頂上肉髻</q>，又以寶珠<q class="cite">以嚴天冠</q>——佛相與菩薩冠飾並見，可說明圖像中身分界線的流動</dd>
+          <dt>對應圖像</dt><dd>菩薩形、寶冠瓔珞；北朝多作交腳坐，置於闕形龕或天宮建築中</dd>
+          <dt>本頁作品</dt><dd><a href="#z2">交腳菩薩像（北魏）</a>、敦煌莫高窟第275窟主尊（北涼說）</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="panel" id="p-down" role="tabpanel" aria-labelledby="tab-down" hidden>
+      <div class="story">
+        <h3>經中的故事：龍華三會</h3>
+        <ol>
+          <li>將來久遠（上生經作五十六億萬歲，後世通行「五十六億七千萬年」之說<sup><a href="#n4" id="r4">4</a></sup>），<q class="cite">閻浮地極為平整，如鏡清明</q>，人<q class="cite">皆壽八萬四千歲</q>。</li>
+          <li>法王蠰佉（羅什本作儴佉）出世，<q class="cite">正法治化，七寶成就</q>；城郭名翅頭（翅頭末），<q class="cite">土地豐熟，人民熾盛，街巷成行</q>。</li>
+          <li>大臣修梵摩與妻梵摩越為彌勒父母；彌勒自兜率天<q class="cite">降神下應從右脇生</q>。</li>
+          <li>彌勒出家，於翅頭城外道樹<q class="cite">名曰龍花</q>者之下，當夜成道。</li>
+          <li>三會說法，度九十六億、九十四億、九十二億人；蠰佉王<q class="cite">賜剃頭師珍寶</q>，率八萬四千眾出家，梵摩越亦率八萬四千婇女求作沙門。彌勒並至山中取迦葉所持釋迦僧伽梨著之。</li>
+          <li>理想國土：<q class="cite">自然生粳米</q>、<q class="cite">自然樹上生衣</q>、<q class="cite">女人年五百歲然後出適</q>、便利時<q class="cite">地自然開，事訖之後地便還合</q>。<sup><a href="#n3" id="r3">3</a></sup></li>
+        </ol>
+      </div>
+      <div>
+        <dl class="facts">
+          <dt>主要經典</dt><dd>《佛說彌勒下生經》，西晉竺法護譯（本頁引文據此）；《佛說彌勒下生成佛經》《佛說彌勒大成佛經》，後秦鳩摩羅什譯</dd>
+          <dt>救度方向</dt><dd>「祂下來」：願於彌勒成佛之世值遇，龍華會上得度；亦易轉為對現世變革的期待</dd>
+          <dt>對應圖像</dt><dd>佛形、佛衣、肉髻；唐代多作倚坐，置於龍華樹下說法場面；經變並繪人間生活</dd>
+          <dt>本頁作品</dt><dd><a href="#z2">彌勒佛立像（486）</a>、<a href="#z3">莫高窟第445、202窟彌勒經變</a></dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="table-scroll">
+      <table class="compare">
+        <thead><tr><th scope="col">比較項</th><th scope="col">上生</th><th scope="col">下生</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">時間</th><td>現在</td><td>未來</td></tr>
+          <tr><th scope="row">地點</th><td>兜率天宮</td><td>閻浮提・翅頭末城・龍華樹下</td></tr>
+          <tr><th scope="row">彌勒身分</th><td>菩薩</td><td>佛</td></tr>
+          <tr><th scope="row">常見姿態</th><td>交腳（北朝）</td><td>倚坐（唐代為盛）、立姿</td></tr>
+          <tr><th scope="row">信眾願望</th><td>命終往生兜率</td><td>值遇龍華三會</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="pull">兩者並非對立：上生經本身即許諾往生者「隨彌勒下閻浮提」，甚至說「設不生天，未來世中龍花菩提樹下亦得值遇」；同一窟壁、同一經變，亦常並陳天宮與龍華。</p>
+  </div>
+</section>
+
+<!-- ============ 第一區 犍陀羅 ============ -->
+<section id="z1">
+  <div class="wrap">
+    <div class="eyebrow"><b>第一區</b><i>Zone 1</i></div>
+    <div class="zone-head">
+      <div class="zone-num">01</div>
+      <h2>有鬍鬚的菩薩</h2>
+      <div class="sub">如何辨認犍陀羅的彌勒？</div>
+    </div>
+    <p class="lead">犍陀羅（Gandhāra）位於今巴基斯坦西北白沙瓦盆地一帶，為南亞與中亞的交會處。貴霜時期（約1–4世紀），當地工坊兼採希臘—羅馬、伊朗與印度傳統，大量製作佛陀與菩薩像。<sup><a href="#n5" id="r5">5</a></sup>彌勒在此多作立姿王子：鼻樑高挺、唇留八字鬍，波浪長髮挽成頂髻，胸前層層瓔珞。</p>
+    <p class="lead">辨識的關鍵在<strong>左手所持水瓶</strong>（梵語 <i>kamaṇḍalu</i>）。水瓶原為婆羅門修行者的用具，呼應經中彌勒的婆羅門出身（上生經稱其<q class="cite">於波羅捺國劫波利村波婆利大婆羅門家生</q>）；華服瓔珞則屬菩薩的王族裝束。兩種身分疊於一身，恰對應彌勒「現為菩薩、當來成佛」的雙重時態。<sup><a href="#n6" id="r6">6</a></sup>雕像殘損、水瓶不存時，頂髻樣式與面容便成為僅餘的線索。</p>
+
+    <div class="works three">
+      <div class="work">
+        <figure><img src="img/e01-cleveland-1969-61.jpg" alt="克利夫蘭藝術博物館藏犍陀羅彌勒立像" data-cap="彌勒｜犍陀羅，約3世紀｜灰色片岩，高66.3公分｜克利夫蘭藝術博物館 1969.61（Open Access）" loading="lazy"></figure>
+        <div class="card">
+          <h3>彌勒</h3>
+          <div class="meta">約3世紀｜犍陀羅｜灰色片岩，高66.3公分<br>克利夫蘭藝術博物館 1969.61</div>
+          <p>蓄小鬍子，鬈髮挽成頂髻，項鍊與臂釧裝點身軀，左手提一小水瓶。館方即依此水瓶判定其為彌勒。</p>
+        </div>
+      </div>
+      <div class="work">
+        <figure><img src="img/e02-met-1991-75.jpg" alt="大都會藝術博物館藏犍陀羅彌勒菩薩立像" data-cap="彌勒菩薩立像｜犍陀羅，約3世紀｜灰色片岩，高163.2公分｜大都會藝術博物館 1991.75（Public Domain）" loading="lazy"></figure>
+        <div class="card">
+          <h3>彌勒菩薩立像</h3>
+          <div class="meta">約3世紀｜犍陀羅｜灰色片岩，高163.2公分<br>大都會藝術博物館 1991.75</div>
+          <p>比一個成年人還高。水瓶僅剩瓶口殘跡，頭頂的環狀髮髻成為辨識線索；基座浮雕有禮拜人物。</p>
+        </div>
+      </div>
+      <div class="work">
+        <figure><img src="img/gandhara-head-met-1987-218-11.jpg" alt="犍陀羅菩薩頭像" data-cap="菩薩頭像｜犍陀羅，3–4世紀｜片岩，高27.2公分｜大都會藝術博物館 1987.218.11" loading="lazy"></figure>
+        <div class="card deep">
+          <h3>菩薩頭像</h3>
+          <div class="meta">3–4世紀｜犍陀羅｜片岩，高27.2公分<br>大都會藝術博物館 1987.218.11</div>
+          <p>身軀已失，只剩頭部。高挽的髮髻、八字鬍與白毫，是判斷菩薩身分的主要依據；尊名則無法僅憑頭部確定。</p>
+        </div>
+      </div>
+    </div>
+    <p class="scale">畫面非等比例。兩件立像同屬一個傳統，原物卻相差近一百公分。</p>
+    <details class="think">
+      <summary>想一想：臉長得「像不像中國人」，能判斷本土化嗎？</summary>
+      <p>不能。犍陀羅藝術本身即是多種文化交流的產物，不宜視為未經交流的單一「印度原型」；比較應落在持物、髮式、衣飾、姿態與題記等可驗證的細節上，而非面相印象。</p>
+    </details>
+  </div>
+</section>
+
+<!-- ============ 第二區 交腳與倚坐 ============ -->
+<section id="z2">
+  <div class="wrap">
+    <div class="eyebrow"><b>第二區</b><i>Zone 2</i></div>
+    <div class="zone-head">
+      <div class="zone-num">02</div>
+      <h2>菩薩與未來佛</h2>
+      <div class="sub">同樣是彌勒，為何裝束與坐姿不同？</div>
+    </div>
+    <p class="lead"><strong>交腳</strong>指垂足而於踝部交叉的坐姿，有別於結跏趺坐。此式見於犍陀羅與中亞，隨佛教東傳：北涼莫高窟第275窟主尊即為交腳彌勒菩薩，側壁闕形龕象徵兜率天宮；439年北魏滅北涼，涼州僧匠東遷平城，交腳菩薩遂成雲岡石窟反覆出現的題材，494年遷都洛陽後再見於龍門。<sup><a href="#n7" id="r7">7</a></sup>在北朝語境中，交腳常與兜率天說法的彌勒菩薩相連；然而姿勢只是線索，尊格判定仍須輔以題記、持物與造像脈絡。</p>
+
+    <div class="works two">
+      <div class="work">
+        <figure><img src="img/e03-met-48-162-2.jpg" alt="北魏交腳菩薩像，砂岩留彩繪" data-cap="交腳菩薩像（館方定名為彌勒）｜北魏，約480–490年｜砂岩留彩繪，高129.5公分｜大都會藝術博物館 48.162.2（Public Domain）" loading="lazy"></figure>
+        <div class="card">
+          <h3>交腳菩薩像</h3>
+          <div class="meta">北魏，約480–490年｜砂岩留彩繪，高129.5公分<br>大都會藝術博物館 48.162.2</div>
+          <p>雙腳交叉、懸而不落，戴高冠、仍著菩薩裝束。館方依著錄定名為彌勒；但並非所有交腳菩薩都是彌勒。</p>
+        </div>
+      </div>
+      <div class="work">
+        <figure><img src="img/sui-crossed-ankle-beilin.jpg" alt="隋代交腳彌勒菩薩像" data-cap="交腳彌勒菩薩像｜隋，581–618年｜藍田黃花石，高185公分｜西安碑林博物館" loading="lazy"></figure>
+        <div class="card">
+          <h3>交腳彌勒菩薩像</h3>
+          <div class="meta">隋，581–618年｜藍田黃花石，高185公分<br>西安碑林博物館</div>
+          <p>端坐蓮臺，頭戴寶冠，胸前垂掛U形瓔珞；面容豐潤、體態挺直，保留北周造像特徵。與北魏作品相隔約一世紀，姿態相承。</p>
+        </div>
+      </div>
+    </div>
+    <details class="think">
+      <summary>細看：兩件交腳像的冠飾、瓔珞與面容，何者相同，何者不同？</summary>
+      <p>相同者為交腳之姿與菩薩裝束；不同者在冠式（北魏高筒冠／隋代寶冠）、瓔珞的繁簡與身軀量感。姿態延續，造型語彙已隨時代與地域改變。</p>
+    </details>
+
+    <h3 style="margin-top:56px;font-size:24px">從菩薩到佛：題記的證據</h3>
+    <p class="lead">彌勒亦以佛的形式出現，表現其未來下生成佛之相。五、六世紀造像題記屢見「值遇彌勒」「龍華三會」之願；彌勒信仰同時具有政治意涵——北魏平城時期曾以帝王比附彌勒，515年沙門法慶更以「新佛出世，除去舊魔」聚眾起事。<sup><a href="#n8" id="r8">8</a></sup>雲岡第7、8窟中，交腳菩薩與倚坐佛並置同壁，或可讀為上生與下生的層次，惟倚坐佛的尊格仍有異說。</p>
+
+    <div class="works two">
+      <div class="work">
+        <figure><img src="img/e04-met-26-123.jpg" alt="北魏太和十年鎏金青銅彌勒佛立像" data-cap="彌勒佛立像｜北魏太和十年（486）｜鎏金青銅，高140.3公分｜大都會藝術博物館 26.123（Public Domain）" loading="lazy"></figure>
+        <div class="card">
+          <h3>彌勒佛立像</h3>
+          <div class="meta">北魏太和十年（486）｜鎏金青銅，高140.3公分<br>大都會藝術博物館 26.123</div>
+          <p>佛衣層層垂褶，右手施無畏、左手與願。館方依基座背面的造像題記，確定其彌勒尊名與486年紀年——圖像判斷與文字證據在此互相支持。<sup><a href="#n9" id="r9">9</a></sup></p>
+        </div>
+      </div>
+      <div class="work">
+        <figure><img src="img/tang-675-seated-maitreya.jpg" alt="唐上元二年漢白玉倚坐彌勒佛" data-cap="彌勒佛坐像｜唐上元二年（675）｜漢白玉，高67公分｜中台世界博物館" loading="lazy"></figure>
+        <div class="card">
+          <h3>彌勒佛坐像</h3>
+          <div class="meta">唐上元二年（675）｜漢白玉，高67公分<br>中台世界博物館</div>
+          <p>雙腿垂下、端坐座上的<strong>倚坐</strong>之姿。座後題記載上元二年七月五日，佛弟子焦仁為父造像供佛；未來佛的信仰，繫於具體的人間親緣。</p>
+        </div>
+      </div>
+    </div>
+    <p class="lead" style="margin-top:28px">唐代以後，倚坐佛裝彌勒漸成主流。690年《大雲經疏》宣稱武則天為彌勒下生；695年莫高窟第96窟倚坐彌勒大像（高三十餘米）開鑿，同年武則天加「慈氏越古」尊號；713年海通發起開鑿的樂山大佛（高七十一米）亦作倚坐彌勒，803年落成。然而初唐下生經變的流行主要承自中原圖像傳統，政治宣傳僅為因素之一，不宜將倚坐彌勒的流布單一歸因於武周。<sup><a href="#n10" id="r10">10</a></sup></p>
+  </div>
+</section>
+
+<!-- ============ 第三區 經變 ============ -->
+<section id="z3">
+  <div class="wrap">
+    <div class="eyebrow"><b>第三區</b><i>Zone 3</i></div>
+    <div class="zone-head">
+      <div class="zone-num">03</div>
+      <h2>人們期待的未來</h2>
+      <div class="sub">彌勒會帶來怎樣的世界？</div>
+    </div>
+    <p class="lead">經變將經文轉譯為整壁圖像。敦煌石窟現存隋至宋的彌勒經變近百幅：北朝至隋多為兜率天說法的上生題材；初唐以後，下生經變漸成主流，並常於畫面上部繪兜率天宮、中部繪龍華三會，再於四周鋪陳一種七收、婚嫁、剃度等場景，使理想國土具備可辨識的人間面貌。<sup><a href="#n11" id="r11">11</a></sup>經文說，彌勒下生之時大地平整、五穀豐收、樹上長出衣服——讀到這一句，敦煌的農人大概會停下來，看看窗外乾裂的田，再看看自己補了又補的衣裳。畫工把這一句畫上了牆。</p>
+
+    <div class="works two">
+      <div class="work">
+        <figure><img src="img/e05-mogao-445-north.jpg" alt="莫高窟第445窟北壁彌勒經變全景" data-cap="莫高窟第445窟北壁　彌勒經變｜盛唐｜壁畫，敦煌研究院原址保存（圖版僅供教學示意）" loading="lazy"></figure>
+        <div class="card">
+          <h3>第445窟北壁　彌勒經變</h3>
+          <div class="meta">盛唐｜壁畫｜敦煌莫高窟，敦煌研究院原址保存</div>
+          <p>上方為兜率天宮，中央為說法場面，四周散布剃度、婚禮與人間生活。上生與下生在同一面牆上展開，理想世界因日常情節而變得具體。<sup><a href="#n12" id="r12">12</a></sup></p>
+        </div>
+      </div>
+      <div class="work">
+        <figure><img src="img/e06-mogao-202-south.jpg" alt="莫高窟第202窟南壁彌勒經變局部" data-cap="莫高窟第202窟南壁　彌勒經變（局部）｜中唐（洞窟始建於初唐）｜壁畫，敦煌研究院原址保存（圖版僅供教學示意）" loading="lazy"></figure>
+        <div class="card">
+          <h3>第202窟南壁　彌勒經變</h3>
+          <div class="meta">中唐（洞窟始建於初唐）｜壁畫｜敦煌研究院原址保存</div>
+          <p>上生與下生同在一壁。「樹上生衣」等情節，把富足的未來畫成可以想像的樣子。須區分洞窟始建與此幅壁畫的年代。</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:56px;font-size:24px">在壁畫裡讀經文</h3>
+    <p class="note-small">點選左側情節，比對畫面與下生經的描述。部分局部圖版的窟號尚待核對，已逐一標示。</p>
+    <div class="explorer">
+      <div class="scenes" role="group" aria-label="壁畫情節">
+        <button class="scene" data-scene="upper" aria-pressed="true">天宮與說法<small>第445窟北壁</small></button>
+        <button class="scene" data-scene="tonsureW" aria-pressed="false">婇女剃度<small>第445窟北壁</small></button>
+        <button class="scene" data-scene="tonsureM" aria-pressed="false">男眾剃度<small>第445窟北壁</small></button>
+        <button class="scene" data-scene="offering" aria-pressed="false">寶物與禮拜<small>第445窟北壁</small></button>
+        <button class="scene" data-scene="wedding" aria-pressed="false">婚嫁<small>臨摹本・窟號待核</small></button>
+        <button class="scene" data-scene="treasure" aria-pressed="false">轉輪王七寶<small>窟號待核</small></button>
+        <button class="scene" data-scene="tree" aria-pressed="false">樹上生衣<small>窟號待核</small></button>
+        <button class="scene" data-scene="city" aria-pressed="false">城郭宅院<small>窟號待核</small></button>
+      </div>
+      <div class="stage" aria-live="polite">
+        <figure><img id="scene-img" src="img/mural-upper-detail.jpg" alt="壁畫局部：天宮與說法" data-cap=""></figure>
+        <div class="card">
+          <h3 id="scene-title"></h3>
+          <blockquote id="scene-text"></blockquote>
+          <p id="scene-note"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 第四區 布袋和尚 ============ -->
+<section id="z4">
+  <div class="wrap">
+    <div class="eyebrow"><b>第四區</b><i>Zone 4</i></div>
+    <div class="zone-head">
+      <div class="zone-num">04</div>
+      <h2>布袋和尚的出現</h2>
+      <div class="sub">一位和尚，如何與彌勒聯繫在一起？</div>
+    </div>
+    <p class="lead">他從天上下來，沒有坐在龍華樹下，而是走進了市集。據《宋高僧傳》與《景德傳燈錄》，契此為五代明州奉化僧，自稱名「契此」，號長汀子；體態肥碩、大腹，常以杖荷一布囊入市行乞，人家給什麼便收什麼，或示人吉凶，時人呼為「布袋和尚」。後梁貞明年間（916，一說917），他端坐於岳林寺東廊磐石上，說偈而化；傳說其後他州仍有人見其負袋而行。<sup><a href="#n13" id="r13">13</a></sup></p>
+    <p class="verse">彌勒真彌勒，分身千百億。<br>時時示時人，時人自不識。</p>
+    <p class="verse-src">——道原，《景德傳燈錄》卷二十七〈布袋和尚〉<sup><a href="#n14" id="r14">14</a></sup></p>
+    <p class="lead">這首偈使信眾把一位行腳僧認作彌勒的「分身」：未來佛不必遠在兜率天或五十六億七千萬年之後，祂可能就在眼前，只是「時人自不識」。彌勒由此由天宮與佛座，走入市井。</p>
+
+    <div class="steps">
+      <div><b>北宋：神聖的布袋</b>傳崔白〈布袋圖〉（1088年刻石）：蹙眉垂口、頭有圓光，著重其神聖性。</div>
+      <div><b>南宋：開口而笑</b>去除頭光、張口大笑，轉向與凡人的親近；杭州飛來峰第68龕大笑布袋與十八羅漢為石刻中的重要例證。</div>
+      <div><b>明清：遍及器用</b>形象擴及書畫、陶瓷與漆器，成為今日最常見的「彌勒佛」樣貌。<sup><a href="#n15" id="r15">15</a></sup></div>
+    </div>
+
+    <div class="works two">
+      <div class="work">
+        <figure><img src="img/e07-npm-chen-hongshou.jpg" alt="陳洪綬布袋和尚像，上方長篇題跋" data-cap="明　陳洪綬〈布袋和尚像〉軸｜絹本，本幅65.3×40公分｜國立故宮博物院 故畫000647（CC BY 4.0 @ www.npm.gov.tw）" loading="lazy"></figure>
+        <div class="card">
+          <h3>陳洪綬〈布袋和尚像〉軸</h3>
+          <div class="meta">明｜絹本，本幅65.3×40公分<br>國立故宮博物院 故畫000647</div>
+          <p>畫像與上方題跋，共同保存了人們對契此的記憶。契此活動於10世紀，此畫成於明代，是後人的描繪，不是生前肖像。<sup><a href="#n16" id="r16">16</a></sup></p>
+        </div>
+      </div>
+      <div class="work">
+        <figure><img src="img/e08-npm-zhang-hong.jpg" alt="張宏畫布袋羅漢，寫意墨筆" data-cap="明　張宏〈畫布袋羅漢〉軸｜紙本，本幅60×30.3公分｜國立故宮博物院 故畫001363（CC BY 4.0 @ www.npm.gov.tw）" loading="lazy"></figure>
+        <div class="card">
+          <h3>張宏〈畫布袋羅漢〉軸</h3>
+          <div class="meta">明｜紙本，本幅60×30.3公分<br>國立故宮博物院 故畫001363</div>
+          <p>寫意墨筆畫出布袋、手杖與念珠。館方題名「布袋羅漢」，並於說明中將其與「彌勒真彌勒」之偈相連；展示時保留原題名，不逕改為彌勒佛像。</p>
+        </div>
+      </div>
+    </div>
+    <details class="think">
+      <summary>細看：別只看人物，也讀一讀題跋。哪三個年代必須分開？</summary>
+      <p>契此的活動年代（約10世紀）、相關傳說流傳與成書的年代（如《宋高僧傳》988年成書、《景德傳燈錄》1004年進呈），以及本頁明代畫作的製作年代。一件明代畫不能證明某種認同最早出現的確切時間。</p>
+    </details>
+  </div>
+</section>
+
+<!-- ============ 第五區 日常 ============ -->
+<section id="z5">
+  <div class="wrap">
+    <div class="eyebrow"><b>第五區</b><i>Zone 5</i></div>
+    <div class="zone-head">
+      <div class="zone-num">05</div>
+      <h2>進入日常的彌勒</h2>
+      <div class="sub">同一個形象，出現在不同的物件上，會有什麼改變？</div>
+    </div>
+    <p class="lead">最後，他變小了。小到可以擺在書桌的一角，小到可以握在掌心。從仰著頭看的大佛，到低下頭看的小物，人與彌勒之間的距離，近到只剩一張桌面。壁畫被禮拜，掛軸被觀賞，瓷塑與漆盒則被擺放、被把玩。</p>
+    <div class="works two">
+      <div class="work">
+        <figure><img src="img/e09-npm-porcelain-budai.jpg" alt="仿時大彬款米色瓷布袋和尚" data-cap="仿時大彬款米色瓷布袋和尚｜晚明至清初｜陶瓷，長14.9、寬10.5、高10.2公分｜國立故宮博物院 贈瓷000172（CC BY 4.0 @ www.npm.gov.tw）" loading="lazy"></figure>
+        <div class="card">
+          <h3>仿時大彬款米色瓷布袋和尚</h3>
+          <div class="meta">晚明至清初（館方斷代）｜陶瓷，高10.2公分<br>國立故宮博物院 贈瓷000172</div>
+          <p>袒腹、倚袋、開懷而笑。與入口的犍陀羅彌勒相比，造型、材質與觀看距離都已改變。題名保留「仿」字：器物署款不等於作者真跡。</p>
+        </div>
+      </div>
+      <div class="work">
+        <figure><img src="img/e10-npm-lacquer-box.jpg" alt="剔紅布袋彌勒人物圓盒蓋面" data-cap="剔紅布袋彌勒人物圓盒｜明，16–17世紀｜漆器，高2.5、盒徑5.4公分｜國立故宮博物院 故漆000401（CC BY 4.0 @ www.npm.gov.tw）" loading="lazy"></figure>
+        <div class="card">
+          <h3>剔紅布袋彌勒人物圓盒</h3>
+          <div class="meta">明，16–17世紀｜剔紅，盒徑5.4公分<br>國立故宮博物院 故漆000401</div>
+          <p>盒蓋上的彌勒肩挑布袋、回首含笑，成了器物裝飾的一部分。無來源紀錄時，不推定具體使用者或供奉方式。<sup><a href="#n17" id="r17">17</a></sup></p>
+        </div>
+      </div>
+    </div>
+    <p class="scale">原物很小：瓷塑高約10公分，漆盒盒徑5.4公分。畫面為放大圖。</p>
+    <details class="think">
+      <summary>細看：肉髻、白毫、長耳垂——在布袋和尚身上還剩哪一個？</summary>
+      <p>大致只剩長耳垂。過去用來辨認佛與菩薩的標準幾乎消失，他偏偏是最容易被認出的彌勒：辨識的依據，已由經典規定的相好，轉為布袋、大腹與笑容構成的新圖式。在今日臺灣民間，「彌勒佛」一詞即多指此一布袋和尚形象。<sup><a href="#n18" id="r18">18</a></sup></p>
+    </details>
+  </div>
+</section>
+
+<!-- ============ 年表 ============ -->
+<section id="chrono">
+  <div class="wrap">
+    <div class="eyebrow"><b>年表</b><i>Chronology</i></div>
+    <h2>年表</h2>
+    <p class="lead">四組作品年代，另設一個文字節點。並置而非取代，不是一條單線的系譜。</p>
+    <div class="chrono">
+      <div class="era"><h3>約3世紀</h3><ul><li><span>約3世紀</span>犍陀羅彌勒菩薩立像；同期秣菟羅亦造持瓶彌勒</li></ul></div>
+      <div class="era"><h3>北朝・隋</h3><ul>
+        <li><span>421–439</span>莫高窟第275窟交腳彌勒菩薩（一說北魏）</li>
+        <li><span>439</span>北魏滅北涼，涼州僧匠東遷平城</li>
+        <li><span>460</span>曇曜開鑿雲岡</li>
+        <li><span>約480–490</span>交腳菩薩像（大都會 48.162.2）</li>
+        <li><span>486</span>彌勒佛立像（大都會 26.123）</li>
+        <li><span>494</span>北魏遷都洛陽</li>
+        <li><span>515</span>法慶起事</li>
+        <li><span>581–618</span>隋交腳彌勒菩薩像（西安碑林）</li></ul></div>
+      <div class="era"><h3>唐代</h3><ul>
+        <li><span>初唐</span>敦煌下生經變漸成主流</li>
+        <li><span>675</span>倚坐彌勒佛坐像</li>
+        <li><span>690</span>《大雲經疏》稱武則天為彌勒下生</li>
+        <li><span>695</span>莫高窟第96窟倚坐大像開鑿</li>
+        <li><span>盛唐</span>第445窟北壁彌勒經變</li>
+        <li><span>713–803</span>樂山大佛</li>
+        <li><span>中唐</span>第202窟南壁彌勒經變</li></ul></div>
+      <div class="era text"><h3>約10世紀</h3><ul>
+        <li><span>916（一說917）</span>布袋和尚契此圓寂</li>
+        <li><span>988／1004</span>《宋高僧傳》成書／《景德傳燈錄》進呈</li>
+        <li>此為人物與傳說的年代，不是本頁作品的年代。</li></ul></div>
+      <div class="era"><h3>宋代</h3><ul>
+        <li><span>1088</span>傳崔白〈布袋圖〉刻石</li>
+        <li><span>南宋</span>飛來峰第68龕布袋開口而笑</li></ul></div>
+      <div class="era"><h3>明清</h3><ul>
+        <li><span>明</span>陳洪綬〈布袋和尚像〉、張宏〈畫布袋羅漢〉</li>
+        <li><span>16–17世紀</span>剔紅布袋彌勒人物圓盒</li>
+        <li><span>晚明至清初</span>仿時大彬款米色瓷布袋和尚</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 回到入口 ============ -->
+<section id="return">
+  <div class="wrap">
+    <div class="eyebrow"><b>結語</b><i>Epilogue</i></div>
+    <h2>一位彌勒，多種面貌</h2>
+    <p class="lead">再看一次入口那兩張臉。左邊的鬍鬚，右邊的大肚；左邊的水瓶，右邊的布袋。兩千年的時間，就夾在這兩只容器之間。</p>
+    <div class="lineup" aria-hidden="false">
+      <figure><img src="img/e01-cleveland-1969-61.jpg" alt="犍陀羅彌勒" loading="lazy"></figure>
+      <figure><img src="img/e03-met-48-162-2.jpg" alt="北魏交腳菩薩" loading="lazy"></figure>
+      <figure><img src="img/e04-met-26-123.jpg" alt="北魏彌勒佛立像" loading="lazy"></figure>
+      <figure><img src="img/e09-npm-porcelain-budai.jpg" alt="布袋和尚瓷塑" loading="lazy" style="max-height:110px"></figure>
+    </div>
+    <div class="lineup-cap"><span>犍陀羅，約3世紀</span><span>北魏，交腳菩薩</span><span>北魏，486年</span><span>晚明至清初</span></div>
+    <p class="note-small">並置，而非取代。畫面非等比例。</p>
+
+    <div class="card" style="margin-top:28px">
+      <p>彌勒可以是在兜率天等待成佛的菩薩，也可以作為未來佛被描繪；布袋和尚，則在化身的認同中與彌勒相聯繫。這些形象並非沿單一路徑彼此取代，而是在不同時代與地域並存、交疊：雲岡的同一面牆上，交腳菩薩與倚坐佛並肩；布袋大笑的時候，殿堂裡倚坐的彌勒佛依然端坐。</p>
+      <p>布袋的偈說，彌勒「分身千百億」。五十六億七千萬年很長，而那一張笑顏，已經把未來先帶到了眼前。</p>
+    </div>
+
+    <h3 style="margin-top:48px;font-size:24px">自我檢測</h3>
+    <p class="note-small">點選你的答案，立即看到解說。</p>
+    <div class="quiz" id="quiz">
+      <div class="q" data-answer="菩薩">
+        <div class="qimg"><img src="img/e03-met-48-162-2.jpg" alt="北魏交腳像" loading="lazy"></div>
+        <p class="stem">1．這尊北魏造像屬於哪一種身分？</p>
+        <div class="opts"><button class="opt">菩薩</button><button class="opt">佛</button><button class="opt">布袋化身</button></div>
+        <p class="fb" data-why="寶冠、菩薩裝束與交腳坐，加上館方著錄，指向兜率天的彌勒菩薩。"></p>
+      </div>
+      <div class="q" data-answer="佛">
+        <div class="qimg"><img src="img/e04-met-26-123.jpg" alt="北魏鎏金立像" loading="lazy"></div>
+        <p class="stem">2．這尊486年的鎏金造像呢？</p>
+        <div class="opts"><button class="opt">菩薩</button><button class="opt">佛</button><button class="opt">布袋化身</button></div>
+        <p class="fb" data-why="佛衣、肉髻，且基座題記確認其為彌勒——表現未來下生成佛的彌勒。"></p>
+      </div>
+      <div class="q" data-answer="上生">
+        <div class="qimg"><img src="img/mural-upper-detail.jpg" alt="壁畫天宮局部" loading="lazy"></div>
+        <p class="stem">3．「願命終往生兜率天，親近彌勒」屬於哪一種信仰方向？</p>
+        <div class="opts"><button class="opt">上生</button><button class="opt">下生</button></div>
+        <p class="fb" data-why="上生信仰以兜率天宮為目標，出自《觀彌勒菩薩上生兜率天經》。"></p>
+      </div>
+      <div class="q" data-answer="下生">
+        <div class="qimg"><img src="img/mural-tree-clothes.jpg" alt="樹上生衣壁畫局部" loading="lazy"></div>
+        <p class="stem">4．「龍華三會、樹上生衣、一種七收」屬於哪一種？</p>
+        <div class="opts"><button class="opt">上生</button><button class="opt">下生</button></div>
+        <p class="fb" data-why="這些是下生經描寫的未來人間淨土，常見於唐代彌勒經變。"></p>
+      </div>
+      <div class="q" data-answer="化身認同" style="grid-column:1/-1">
+        <p class="stem">5．布袋和尚之所以被認作彌勒，最主要的依據是什麼？</p>
+        <div class="opts"><button class="opt">外貌與佛經記載相符</button><button class="opt">化身認同</button><button class="opt">兜率天經的記載</button></div>
+        <p class="fb" data-why="依據在於「彌勒真彌勒，分身千百億」之偈與其後的化身信仰，而非經典規定的佛菩薩相好。"></p>
+      </div>
+    </div>
+    <p class="score" id="score" aria-live="polite"></p>
+
+    <div class="card deep" style="margin-top:36px">
+      <h3>現在，你會怎樣解釋入口這兩件作品的關係？</h3>
+      <p>提示：試著提到「菩薩」「未來佛」或「化身」，而不只是外貌的變化。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 註釋 ============ -->
+<section id="notes" class="notes">
+  <div class="wrap">
+    <div class="eyebrow"><b>註釋與參考資料</b><i>Notes</i></div>
+    <h2>註釋</h2>
+    <p class="note-small">採 Chicago 格式（註腳—書目體例）。上生、下生經引文據 CBETA 本《大正藏》第452、453號；其餘佛典未經逐字核對者，以轉述呈現。</p>
+    <ol>
+      <li id="n1">彌勒名義及其未來佛定位，參楊曾文，〈彌勒經典和彌勒信仰的民族化〉；「阿逸多」之稱及「次當作佛」之記，見沮渠京聲譯，《佛說觀彌勒菩薩上生兜率天經》，《大正藏》第14冊，第452號。<a class="backref" href="#r1" aria-label="返回正文">↩</a></li>
+      <li id="n2">沮渠京聲譯，《佛說觀彌勒菩薩上生兜率天經》，收入《大正新脩大藏經》第14冊，第452號（CBETA 2026 版）。本頁引文據此本。<a class="backref" href="#r2" aria-label="返回正文">↩</a></li>
+      <li id="n3">竺法護譯，《佛說彌勒下生經》，收入《大正新脩大藏經》第14冊，第453號（CBETA 2026 版）。本頁下生引文據此本；鳩摩羅什譯《佛說彌勒下生成佛經》（第454號）、《佛說彌勒大成佛經》（第456號）於人名譯寫（如儴佉、翅頭末）、數目與情節詳略互有出入。<a class="backref" href="#r3" aria-label="返回正文">↩</a></li>
+      <li id="n4">《佛說觀彌勒菩薩上生兜率天經》云：「閻浮提歲數五十六億萬歲，爾乃下生於閻浮提，如《彌勒下生經》說。」《大正藏》第14冊，第452號。「五十六億七千萬年」為後世通行之數，諸經所載不一。<a class="backref" href="#r4" aria-label="返回正文">↩</a></li>
+      <li id="n5">Kurt A. Behrendt, <i>The Art of Gandhara in The Metropolitan Museum of Art</i> (New York: Metropolitan Museum of Art, 2007).<a class="backref" href="#r5" aria-label="返回正文">↩</a></li>
+      <li id="n6">Cleveland Museum of Art, “Maitreya,” object no. 1969.61, <a href="https://www.clevelandart.org/art/1969.61">https://www.clevelandart.org/art/1969.61</a>; The Metropolitan Museum of Art, “Standing Bodhisattva Maitreya,” accession no. 1991.75, <a href="https://www.metmuseum.org/art/collection/search/38474">https://www.metmuseum.org/art/collection/search/38474</a>.<a class="backref" href="#r6" aria-label="返回正文">↩</a></li>
+      <li id="n7">第275窟年代取敦煌研究院通行的北涼說；另有北魏說（宿白，約484–494年）。交腳彌勒自河西至平城、洛陽的傳布，參李玉珉，〈南北朝彌勒圖像與信仰〉，《故宮學術季刊》30卷2期（2012），<a href="https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=3815">館方PDF</a>；王友奎，〈北朝大乘成佛圖像與思想：以雲岡石窟第7、8窟為中心〉。<a class="backref" href="#r7" aria-label="返回正文">↩</a></li>
+      <li id="n8">法慶事見魏收，《魏書》卷十九上〈景穆十二王列傳上・京兆王子推附元遙〉（北京：中華書局，1974）。造像題記中的彌勒願文，參李玉珉，〈南北朝彌勒圖像與信仰〉。<a class="backref" href="#r8" aria-label="返回正文">↩</a></li>
+      <li id="n9">The Metropolitan Museum of Art, “Buddha Maitreya (Mile),” accession no. 26.123, <a href="https://www.metmuseum.org/art/collection/search/42733">https://www.metmuseum.org/art/collection/search/42733</a>；交腳像見同館，accession no. 48.162.2, <a href="https://www.metmuseum.org/art/collection/search/42712">https://www.metmuseum.org/art/collection/search/42712</a>.<a class="backref" href="#r9" aria-label="返回正文">↩</a></li>
+      <li id="n10">大西磨希子，〈唐代における倚坐形彌勒佛の流布と武則天〉，《敦煌寫本研究年報》第10號（2016）；李玉珉，〈敦煌初唐的彌勒經變〉，《佛學研究中心學報》第5期（2000）。樂山大佛事，參黃夏年，〈長江上游佛教的彌勒大佛信仰〉，《禪與人類文明研究》第13期（2023）。<a class="backref" href="#r10" aria-label="返回正文">↩</a></li>
+      <li id="n11">李玉珉，〈敦煌初唐的彌勒經變〉，統計敦煌石窟存隋至宋彌勒經變九十八幅，並指出初唐以下生經變為主體。<a class="backref" href="#r11" aria-label="返回正文">↩</a></li>
+      <li id="n12">敦煌研究院，〈莫高窟第445窟〉，<a href="https://www.dha.ac.cn/info/1425/3594.htm">https://www.dha.ac.cn/info/1425/3594.htm</a>；敦煌研究院，〈莫高窟第202窟〉，<a href="https://www.dha.ac.cn/info/1425/3633.htm">https://www.dha.ac.cn/info/1425/3633.htm</a>.<a class="backref" href="#r12" aria-label="返回正文">↩</a></li>
+      <li id="n13">贊寧，《宋高僧傳》卷二十一〈唐明州奉化縣契此傳〉，《大正藏》第50冊，第2061號；道原，《景德傳燈錄》卷二十七〈布袋和尚〉，《大正藏》第51冊，第2076號。圓寂年各本作貞明二年或三年，故並存916、917兩說。<a class="backref" href="#r13" aria-label="返回正文">↩</a></li>
+      <li id="n14">道原，《景德傳燈錄》卷二十七，《大正藏》第51冊，第2076號。<a class="backref" href="#r14" aria-label="返回正文">↩</a></li>
+      <li id="n15">傳崔白〈布袋圖〉拓本，見 Princeton University Art Museum, “Budai with Staff and Bag”；南宋以後的形象轉變，參本組策展手冊〈年表〉所列飛來峰第68龕等例。<a class="backref" href="#r15" aria-label="返回正文">↩</a></li>
+      <li id="n16">國立故宮博物院，〈陳洪綬布袋和尚像〉，故畫000647，<a href="https://digitalarchive.npm.gov.tw/opendata/Pub/Detail/14828?dep=P&amp;mode=full">典藏資料檢索系統</a>；〈張宏畫布袋羅漢〉，故畫001363，<a href="https://digitalarchive.npm.gov.tw/opendata/Pub/Detail/5500?dep=P&amp;mode=full">典藏資料檢索系統</a>。<a class="backref" href="#r16" aria-label="返回正文">↩</a></li>
+      <li id="n17">國立故宮博物院，〈仿時大彬款米色瓷布袋和尚〉，贈瓷000172，<a href="https://digitalarchive.npm.gov.tw/Collection/Detail/2500?dep=U">典藏資料檢索系統</a>；〈剔紅布袋彌勒人物圓盒〉，故漆000401，<a href="https://digitalarchive.npm.gov.tw/opendata/Pub/Detail/62065?dep=U&amp;mode=full">典藏資料檢索系統</a>。<a class="backref" href="#r17" aria-label="返回正文">↩</a></li>
+      <li id="n18">國立臺灣歷史博物館，《臺灣民俗文物辭典》，「彌勒佛」條，<a href="https://dict.th.gov.tw/detailPage.aspx?Ca=284&amp;ID=1224">https://dict.th.gov.tw/detailPage.aspx?Ca=284&amp;ID=1224</a>.<a class="backref" href="#r18" aria-label="返回正文">↩</a></li>
+    </ol>
+
+    <h3>徵引書目</h3>
+    <ul class="biblio">
+      <li>《大正新脩大藏經》。東京：大正一切經刊行會，1924–1934。第14冊第452、453、454、456號；第50冊第2061號；第51冊第2076號。</li>
+      <li>大西磨希子。〈唐代における倚坐形彌勒佛の流布と武則天〉。《敦煌寫本研究年報》第10號（2016）。</li>
+      <li>王友奎。〈北朝大乘成佛圖像與思想：以雲岡石窟第7、8窟為中心〉。</li>
+      <li>李玉珉。〈敦煌初唐的彌勒經變〉。《佛學研究中心學報》第5期（2000）。</li>
+      <li>李玉珉。〈南北朝彌勒圖像與信仰〉。《故宮學術季刊》30卷2期（2012）。</li>
+      <li>楊曾文。〈彌勒經典和彌勒信仰的民族化〉。</li>
+      <li>黃夏年。〈長江上游佛教的彌勒大佛信仰〉。《禪與人類文明研究》第13期（2023）。</li>
+      <li>魏收。《魏書》。北京：中華書局，1974。</li>
+      <li>國立臺灣歷史博物館。《臺灣民俗文物辭典》。https://dict.th.gov.tw/。</li>
+      <li>Behrendt, Kurt A. <i>The Art of Gandhara in The Metropolitan Museum of Art</i>. New York: Metropolitan Museum of Art, 2007.</li>
+            <li>Coomaraswamy, Ananda K. “The Origin of the Buddha Image.” <i>The Art Bulletin</i> 9, no. 4 (1927): 287–329.</li>
+      <li>Wang, Michelle C. “Early Chinese Buddhist Sculptures as Animate Bodies and Living Presences.” <i>Ars Orientalis</i> 46 (2016): 13–38.</li>
+    </ul>
+
+    <h3>圖版來源與授權</h3>
+    <div class="table-scroll">
+    <table class="credit-table">
+      <thead><tr><th>作品</th><th>來源</th><th>授權／狀態</th></tr></thead>
+      <tbody>
+        <tr><td>犍陀羅彌勒（1969.61）</td><td>克利夫蘭藝術博物館</td><td>Open Access（CC0）</td></tr>
+        <tr><td>彌勒菩薩立像（1991.75）、交腳菩薩像（48.162.2）、彌勒佛立像（26.123）、菩薩頭像（1987.218.11）</td><td>大都會藝術博物館</td><td>Public Domain；頭像授權待確認</td></tr>
+        <tr><td>陳洪綬〈布袋和尚像〉、張宏〈畫布袋羅漢〉、仿時大彬款瓷布袋和尚、剔紅圓盒</td><td>國立故宮博物院</td><td>CC BY 4.0 @ www.npm.gov.tw（局部裁切者另註）</td></tr>
+        <tr><td>莫高窟第445、202窟彌勒經變及局部（含婚嫁臨摹本）</td><td>敦煌研究院（原址保存）</td><td>僅供課堂教學示意；高清下載、裁切與再上傳須依敦煌研究院授權規則另行申請</td></tr>
+        <tr><td>隋交腳彌勒菩薩像、唐上元二年彌勒佛坐像</td><td>西安碑林博物館；中台世界博物館</td><td>授權待確認，僅供教學示意</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ttl">誰是彌勒</div>
+    <p>從犍陀羅菩薩到布袋和尚｜線上展覽導覽<br>國立陽明交通大學　人文社會學系<br>小組成員　薛勁松　陳孟隄　江詠竣　黃百佳　蓋天晴</p>
+    <div class="pigments" aria-label="本頁配色：敦煌壁畫傳統色">
+      <div><i style="background:#5F7955"></i>砂綠</div><div><i style="background:#7BCFA6"></i>石青</div><div><i style="background:#206864"></i>石綠</div><div><i style="background:#955539"></i>赭色</div>
+      <div><i style="background:#B4884D"></i>雌黃</div><div><i style="background:#D12920"></i>銀硃</div><div><i style="background:#F0C239"></i>緗色</div><div><i style="background:#50616D"></i>墨色</div>
+    </div>
+    <p>本頁配色取自敦煌壁畫的傳統礦物顏料色。</p>
+    <img src="img/poster.jpg" alt="展覽海報：誰是彌勒，以犍陀羅彌勒立像為主圖" loading="lazy" data-cap="展覽海報">
+  </div>
+</footer>
+
+<dialog id="lb" aria-label="放大圖版">
+  <button type="button" id="lb-close">關閉 ✕</button>
+  <img id="lb-img" alt="">
+  <p id="lb-cap"></p>
+</dialog>
+
+<script>
+(function(){
+  /* 1. 開場提問 */
+  var replies={
+    yes:"你的直覺是對的。但「有關」的依據是什麼？外貌顯然無法回答。",
+    no:"就外貌而言，這是合理的判斷；然而兩件作品都被著錄為與彌勒相關的形象。差異從何而來？",
+    unsure:"保留判斷是好的起點。本頁要回答的，正是：憑什麼說它們有關？"
+  };
+  var btns=document.querySelectorAll('[data-answer].btn');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      btns.forEach(function(x){x.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true');
+      document.getElementById('reply').textContent=replies[b.dataset.answer];
+      document.getElementById('pair').classList.remove('masked');
+      var r=document.getElementById('reveal');
+      if(!r.classList.contains('on')){r.classList.add('on');}
+    });
+  });
+
+  /* 2. 上生／下生分頁 */
+  var tabs=[document.getElementById('tab-up'),document.getElementById('tab-down')];
+  function select(t){
+    tabs.forEach(function(x){
+      var on=x===t, p=document.getElementById(x.getAttribute('aria-controls'));
+      x.setAttribute('aria-selected',on); x.tabIndex=on?0:-1;
+      p.classList.toggle('on',on); p.hidden=!on;
+    });
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){select(t)});
+    t.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var n=tabs[(i+1)%2];select(n);n.focus();}
+    });
+  });
+
+  /* 3. 壁畫情節 */
+  var scenes={
+    upper:{img:'mural-upper-detail.jpg',title:'天宮與說法',src:'第445窟北壁（盛唐）',
+      text:'上生經：彌勒於兜率陀天「晝夜六時，常說不退轉地法輪之行」；下生經：於龍花樹下成道，三會說法。',
+      note:'上方殿閣多表兜率天宮，下方為說法聖眾與聽法人群。上生與下生在同一畫面中由上而下展開。'},
+    tonsureW:{img:'mural-tonsure-women.jpg',title:'婇女剃度',src:'第445窟北壁（盛唐）',
+      text:'「佛母梵摩越復將八萬四千婇女之眾往至佛所求作沙門。」',
+      note:'帳中女眾等待落髮，比丘持剃刀、侍者捧盆瓶。下生的理想世界不僅豐足，也以出家聞法為歸宿。'},
+    tonsureM:{img:'mural-tonsure-men.jpg',title:'男眾剃度',src:'第445窟北壁（盛唐）',
+      text:'「大王復於異時立太子為王，賜剃頭師珍寶，復以雜寶與諸梵志，將八萬四千眾往至佛所求作沙門。」',
+      note:'展開袈裟的比丘與跪坐落髮的男子，是「三會度人」的視覺化：數以億計的度化，被畫成一個個可辨識的人。'},
+    offering:{img:'mural-offering.jpg',title:'寶物與禮拜',src:'第445窟北壁（盛唐）',
+      text:'「金、銀、珍寶……各散在地，無人省錄。」「賜剃頭師珍寶，復以雜寶與諸梵志。」',
+      note:'台座上陳列寶物，前方有人五體投地。此局部可能對應蠰佉王施寶、出家的情節；確切對應仍待核對。'},
+    wedding:{img:'mural-wedding.jpg',title:'婚嫁',src:'臨摹本，原壁窟號待核',
+      text:'「人壽極長，無有諸患，皆壽八萬四千歲。女人年五百歲然後出適。」',
+      note:'帳幕之內行禮，帳外有人執禮、有人觀看。人壽漫長、無病無災，婚嫁被延至五百歲——畫工以唐代婚俗描繪經中的理想時間。此為現代臨摹本，非原壁照片。'},
+    treasure:{img:'mural-seven-treasures.jpg',title:'轉輪王七寶',src:'窟號待核',
+      text:'「法王出現，名曰蠰佉。正法治化，七寶成就。所謂七寶者，輪寶、象寶、馬寶、珠寶、玉女寶、典兵寶、守藏之寶。」',
+      note:'象寶、馬寶、立於柱上的火焰珠寶與盛裝的玉女寶依序出現。轉輪王的太平之治，是彌勒下生的政治背景，也讓後世統治者得以比附。'},
+    tree:{img:'mural-tree-clothes.jpg',title:'樹上生衣',src:'窟號待核；敦煌研究院第202窟介紹述及此情節',
+      text:'「時閻浮地內，自然樹上生衣，極細柔軟，人取著之。」',
+      note:'綠樹枝頭垂掛衣裳。對以紡織為重負的農家而言，這是最樸素也最具體的淨土。'},
+    city:{img:'mural-city.jpg',title:'城郭宅院',src:'窟號待核',
+      text:'「當有城郭名曰翅頭，東西十二由旬，南北七由旬，土地豐熟，人民熾盛，街巷成行。」',
+      note:'未來的城被畫成唐代的院落與屋宇：經中的翅頭城，借用了畫工眼前的建築語彙。'}
+  };
+  function showScene(key){
+    var s=scenes[key], im=document.getElementById('scene-img');
+    im.src='img/'+s.img; im.alt='壁畫局部：'+s.title;
+    im.dataset.cap=s.title+'｜'+s.src+'｜敦煌研究院，僅供教學示意';
+    document.getElementById('scene-title').textContent=s.title;
+    document.getElementById('scene-text').textContent=s.text;
+    document.getElementById('scene-note').textContent=s.note+'（'+s.src+'）';
+  }
+  var sbtns=document.querySelectorAll('.scene');
+  sbtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      sbtns.forEach(function(x){x.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true');
+      showScene(b.dataset.scene);
+    });
+  });
+  showScene('upper');
+
+  /* 4. 自我檢測 */
+  var qs=document.querySelectorAll('.q'), done=0, right=0;
+  qs.forEach(function(q){
+    var opts=q.querySelectorAll('.opt'), fb=q.querySelector('.fb');
+    opts.forEach(function(o){
+      o.addEventListener('click',function(){
+        if(q.dataset.done)return;
+        q.dataset.done='1'; done++;
+        var ok=o.textContent===q.dataset.answer;
+        if(ok)right++;
+        opts.forEach(function(x){ if(x.textContent===q.dataset.answer)x.classList.add('right'); x.disabled=true;});
+        if(!ok)o.classList.add('wrong');
+        fb.textContent=(ok?'正確。':'答案是「'+q.dataset.answer+'」。')+fb.dataset.why;
+        if(done===qs.length){
+          document.getElementById('score').textContent='完成：答對 '+right+' / '+qs.length+' 題。';
+        }
+      });
+    });
+  });
+
+  /* 5. 放大檢視 */
+  var lb=document.getElementById('lb'), li=document.getElementById('lb-img'), lc=document.getElementById('lb-cap');
+  document.addEventListener('click',function(e){
+    var t=e.target;
+    if(t.tagName==='IMG' && t.dataset.cap!==undefined && !lb.contains(t)){
+      li.src=t.src; li.alt=t.alt; lc.textContent=t.dataset.cap||t.alt;
+      if(lb.showModal)lb.showModal();
+    }
+  });
+  document.getElementById('lb-close').addEventListener('click',function(){lb.close()});
+  lb.addEventListener('click',function(e){if(e.target===lb)lb.close()});
+})();
+</script>
+</body>
+</html>
