@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 標題用展名即可（二至四字更佳），說明放 description -->
+<title>【展名】</title>
+<meta name="description" content="【一句話：展題、年代範圍、核心問題】">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<!-- 單檔發布：把 exhibition.css 整份貼進 <style>；多檔發布：改用 <link rel="stylesheet" href="exhibition.css"> -->
+<style>
+/* ← 貼入 assets/exhibition.css，並依展題替換 :root 色票 */
+</style>
+</head>
+<body>
+
+<div class="band" aria-hidden="true"></div>
+<header class="bar">
+  <div class="wrap">
+    <div class="brand"><b>【展名】</b><span>線上特展</span></div>
+    <!-- 導覽列依實際展廳增減；錨點與下方 section id 對應 -->
+    <nav class="nav" aria-label="展廳導覽">
+      <a href="#prologue">序廳</a><a href="#intro">展覽導言</a><a href="#g1">第一展廳</a>
+      <a href="#g2">第二展廳</a><a href="#chrono">年表</a><a href="#epilogue">尾廳</a>
+      <a href="#notes">註釋</a><a href="#catalogue">展品圖錄</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ 序廳：以一個觀看問題開場，兩件對照作品，先遮蔽名稱 ============ -->
+<section id="prologue" aria-labelledby="q-title">
+  <div class="wrap">
+    <div class="kicker">序廳<i>Prologue</i></div>
+    <h2 class="question" id="q-title">【一個需要憑眼睛回答的問題】</h2>
+    <p class="hint">請先憑觀看作答。作品名稱暫不顯示。</p>
+
+    <div class="duo" id="duo">
+      <figure>
+        <img src="img/object-01.jpg" alt="【客觀描述畫面，不寫作品名】" data-cap="【完整說明牌文字，供燈箱使用】">
+        <figcaption><span class="mask">作品一</span><span class="real">【品名】<br>【年代｜材質，尺寸】</span></figcaption>
+      </figure>
+      <figure>
+        <img src="img/object-02.jpg" alt="【客觀描述畫面】" data-cap="【完整說明牌文字】">
+        <figcaption><span class="mask">作品二</span><span class="real">【品名】<br>【年代｜材質，尺寸】</span></figcaption>
+      </figure>
+    </div>
+    <p class="scale-note">圖像非等比例呈現。原物高度：【A】公分、【B】公分。</p>
+
+    <div class="choices" role="group" aria-label="你的判斷">
+      <button class="choice" data-answer="yes" aria-pressed="false">【選項一】</button>
+      <button class="choice" data-answer="no" aria-pressed="false">【選項二】</button>
+      <button class="choice" data-answer="unsure" aria-pressed="false">無法判斷</button>
+    </div>
+
+    <!-- 作答後才顯示：回覆 → 說明為何此問題值得問 → 展名鎖版 -->
+    <div class="reveal" id="reveal" aria-live="polite">
+      <p class="reply" id="reply"></p>
+      <p class="reply">【一段話：交代兩件作品的年代、尺寸、著錄差距，引出展覽的核心問題。只陳述館方著錄與可查證的事實。】</p>
+      <div class="lockup">
+        <div>
+          <div class="label-top">線上特展　ONLINE EXHIBITION</div>
+          <h1>【展名】</h1>
+          <div class="sub">【副標題】</div>
+          <div class="en">【English title】</div>
+        </div>
+        <dl class="facts-strip">
+          <dt>展覽形式</dt><dd>線上展覽</dd>
+          <dt>展品</dt><dd>【N】件作品</dd>
+          <dt>年代範圍</dt><dd>【起訖】</dd>
+          <dt>展區</dt><dd>【序廳、…、尾廳】</dd>
+          <dt>建議觀展</dt><dd>約【N】分鐘</dd>
+          <dt>策展</dt><dd>【單位與小組】</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 展覽導言：背景、核心問題、不主張什麼 ============ -->
+<section class="gallery" id="intro" style="--sec:var(--cihuang)">
+  <div class="wrap">
+    <div class="g-head">
+      <div class="g-no">展覽導言<i>Introduction</i></div>
+      <h2>【導言標題】</h2>
+    </div>
+    <div class="wall narrow">
+      <p class="lede">【第一段：定義展題的核心概念，一句話講完。】<sup><a href="#n1" id="r1">1</a></sup></p>
+      <p>【第二段：本展要探討什麼問題，分幾個展廳。】</p>
+      <p>【第三段：節制聲明——本展不主張什麼（例如不主張作品間有直接傳承）。】</p>
+    </div>
+    <!-- 可選：三欄概念對照 -->
+    <div class="ident">
+      <div class="object">
+        <figure><img src="img/object-01.jpg" alt="" data-cap="" loading="lazy"></figure>
+        <div class="label"><div class="cat">I</div><h4>【概念一】</h4><p class="text">【一句話定義】</p></div>
+      </div>
+      <!-- 複製 .object 成二至三欄 -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ 概念／經典展區：分頁 + 示意圖 + 比較表（可選） ============ -->
+<section class="gallery" id="concept" style="--sec:var(--zhe)">
+  <div class="wrap">
+    <div class="g-head">
+      <div class="g-no">【區名】<i>Concept</i></div>
+      <h2>【甲與乙】</h2>
+      <div class="q">【導覽問題】</div>
+    </div>
+    <div class="tabs" role="tablist" aria-label="【甲／乙】">
+      <button class="tab" role="tab" id="tab-a" aria-controls="p-a" aria-selected="true">【甲】</button>
+      <button class="tab" role="tab" id="tab-b" aria-controls="p-b" aria-selected="false" tabindex="-1">【乙】</button>
+    </div>
+    <div class="panel on" id="p-a" role="tabpanel" aria-labelledby="tab-a">
+      <div class="story">
+        <h4>【原典所述】</h4>
+        <ol><li>【逐條轉述；直接引文用 <q class="cite">…</q> 並註明出處】</li></ol>
+      </div>
+      <dl class="facts"><dt>典據</dt><dd>【】</dd><dt>對應圖像</dt><dd>【】</dd><dt>相關展品</dt><dd><a href="#g1">Cat. 1</a></dd></dl>
+    </div>
+    <div class="panel" id="p-b" role="tabpanel" aria-labelledby="tab-b" hidden>
+      <div class="story"><h4>【】</h4><ol><li>【】</li></ol></div>
+      <dl class="facts"><dt>典據</dt><dd>【】</dd></dl>
+    </div>
+    <div class="table-scroll">
+      <table class="compare">
+        <thead><tr><th scope="col">比較項</th><th scope="col">【甲】</th><th scope="col">【乙】</th></tr></thead>
+        <tbody><tr><th scope="row">【項目】</th><td>【】</td><td>【】</td></tr></tbody>
+      </table>
+    </div>
+    <p class="pull">【一句收束：兩者關係，避免二分對立。】</p>
+  </div>
+</section>
+
+<!-- ============ 展廳：牆面文字 → 展品 + 說明牌 → 觀看提示（每廳重複） ============ -->
+<section class="gallery" id="g1" style="--sec:var(--mo)">
+  <div class="wrap">
+    <div class="g-head">
+      <div class="g-no">第一展廳<i>Gallery 1</i></div>
+      <h2>【展廳標題】</h2>
+      <div class="q">【導覽問題】</div>
+    </div>
+    <div class="wall narrow">
+      <p class="lede">【牆面文字第一段：背景，第三人稱、現在式。】<sup><a href="#n2" id="r2">2</a></sup></p>
+      <p>【第二段：本廳要看的辨識線索或論點。】</p>
+    </div>
+
+    <!-- c2＝兩欄、c3＝三欄；.object 內固定為「圖版 + 說明牌」 -->
+    <div class="objects c2">
+      <div class="object">
+        <figure><img src="img/object-01.jpg" alt="【客觀描述】" data-cap="Cat. 1　【品名】｜【年代】｜【材質，尺寸】｜【典藏單位 館藏號】" loading="lazy"></figure>
+        <div class="label">
+          <div class="cat">Cat. 1</div>
+          <h4>【品名（保留館方原題名）】</h4>
+          <p class="tomb">【地域】｜【年代】<br>【材質】｜【尺寸，註明量法】<br>【典藏單位】｜【館藏號】</p>
+          <p class="text">【解說 60–100 字：觀看重點與可查證的事實；不推測創作者心理。】</p>
+        </div>
+      </div>
+      <!-- 複製 .object -->
+    </div>
+    <p class="scale">圖像非等比例。【原物尺寸差異說明】</p>
+    <details class="look">
+      <summary>【一個讓觀眾回頭看畫面的問題】</summary>
+      <p>【提示性答案：點出證據在哪裡，而非直接下結論。】</p>
+    </details>
+  </div>
+</section>
+
+<!-- ============ 細讀：點選情節對照局部圖與原文（可選） ============ -->
+<section class="gallery" id="g2" style="--sec:var(--shilu)">
+  <div class="wrap">
+    <div class="g-head">
+      <div class="g-no">第二展廳<i>Gallery 2</i></div>
+      <h2>【標題】</h2>
+      <div class="q">【問題】</div>
+    </div>
+    <h3 class="sub-h">細讀：【原文與畫面】</h3>
+    <p class="wall-note">選擇情節，對照局部與原文。出處未確認者已標「待核」。</p>
+    <div class="explorer">
+      <div class="scenes" role="group" aria-label="情節">
+        <button class="scene" data-scene="s1" aria-pressed="true">【情節一】<small>D1｜【出處】</small></button>
+        <button class="scene" data-scene="s2" aria-pressed="false">【情節二】<small>D2｜出處待核</small></button>
+      </div>
+      <div class="stage" aria-live="polite">
+        <figure><img id="scene-img" src="img/detail-01.jpg" alt="" data-cap=""></figure>
+        <div class="label" style="margin-top:0">
+          <div class="cat" id="scene-cat"></div>
+          <h4 id="scene-title"></h4>
+          <p class="tomb" id="scene-src"></p>
+          <blockquote id="scene-text"></blockquote>
+          <p class="text" id="scene-note"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 年表：人物／事件／作品三種年代分開標示 ============ -->
+<section class="gallery" id="chrono" style="--sec:var(--mo)">
+  <div class="wrap">
+    <div class="g-head">
+      <div class="g-no">年表<i>Chronology</i></div>
+      <h2>年表</h2>
+      <div class="q">【例：人物活動、傳說流傳與作品製作，是不同的年代。】</div>
+    </div>
+    <div class="chrono">
+      <div class="era"><h4>【時期】</h4><ul>
+        <li><span>【年份】</span>【事件或作品（Cat. N）】</li>
+      </ul></div>
+      <!-- 非作品年代的文字節點加 class="era text"，以灰字區別 -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ 尾廳：回到序廳、並置、結論、展後練習 ============ -->
+<section class="gallery" id="epilogue" style="--sec:var(--yinzhu)">
+  <div class="wrap">
+    <div class="g-head">
+      <div class="g-no">尾廳<i>Epilogue</i></div>
+      <h2>【結語標題】</h2>
+    </div>
+    <div class="wall narrow">
+      <p class="lede">【回到序廳那兩件作品，用觀看過的線索重新回答開場問題。】</p>
+    </div>
+    <div class="lineup">
+      <img src="img/object-01.jpg" alt="" loading="lazy"><img src="img/object-02.jpg" alt="" loading="lazy">
+    </div>
+    <div class="lineup-cap"><span>Cat. 1｜【年代】</span><span>Cat. 2｜【年代】</span></div>
+    <p class="scale">並置而非取代。圖像非等比例。</p>
+
+    <h3 class="sub-h">展後練習</h3>
+    <p class="wall-note">選擇答案後即顯示解說。</p>
+    <div class="quiz">
+      <div class="qz" data-answer="【正解文字，須與其中一個按鈕完全相同】">
+        <p class="stem">1．【題幹】</p>
+        <div class="opts"><button class="opt">【選項A】</button><button class="opt">【選項B】</button></div>
+        <p class="fb" data-why="【解說：指出判斷所依的證據。】"></p>
+      </div>
+    </div>
+    <p class="score" id="score" aria-live="polite"></p>
+    <div class="closing-q">
+      <h4>【回到序廳的開放問題】</h4>
+      <p>提示：【請觀眾用到本展的哪些概念，而不只談外觀。】</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 註釋與書目（Chicago 註腳—書目體例） ============ -->
+<section class="gallery notes" id="notes" style="--sec:var(--mo)">
+  <div class="wrap">
+    <div class="g-head"><div class="g-no">註釋與書目<i>Notes &amp; Bibliography</i></div><h2>註釋</h2></div>
+    <p class="wall-note">採 Chicago 格式。直接引文僅限已逐字核對的版本；未核對者以轉述呈現並於此註明。</p>
+    <ol>
+      <li id="n1">【作者，〈篇名〉，《刊名》卷期（年份）。】<a class="backref" href="#r1" aria-label="返回正文">↩</a></li>
+    </ol>
+    <h3>徵引書目</h3>
+    <ul class="biblio"><li>【依作者姓氏排序】</li></ul>
+  </div>
+</section>
+
+<!-- ============ 展品圖錄：以表格呈現 ============ -->
+<section class="gallery" id="catalogue" style="--sec:var(--shilu)">
+  <div class="wrap">
+    <div class="g-head">
+      <div class="g-no">展品圖錄<i>Catalogue</i></div>
+      <h2>展品圖錄</h2>
+      <div class="q">本展【N】件作品之基本資料、典藏與圖版授權。</div>
+    </div>
+    <p class="wall-note">尺寸單位為公分。點選縮圖可放大。</p>
+    <table class="catalogue">
+      <caption>表一　展品一覽</caption>
+      <thead>
+        <tr><th scope="col"><span class="sr">圖版</span></th><th scope="col">編號</th><th scope="col">作品名稱</th><th scope="col">年代</th><th scope="col">地域</th><th scope="col">材質</th><th scope="col">尺寸</th><th scope="col">典藏單位／館藏號</th><th scope="col">圖版授權</th><th scope="col">展區</th></tr>
+      </thead>
+      <tbody>
+        <tr class="groupline"><td colspan="10">第一展廳　【標題】</td></tr>
+        <tr>
+          <td class="thumb"><img src="img/object-01.jpg" alt="" data-cap="Cat. 1　【品名】" loading="lazy"></td>
+          <td class="no" data-label="編號">Cat. 1</td>
+          <td data-label="名稱"><span class="t">【品名】</span></td>
+          <td data-label="年代">【】</td>
+          <td data-label="地域">【】</td>
+          <td data-label="材質">【】</td>
+          <td data-label="尺寸">【】</td>
+          <td data-label="典藏"><a href="【官方作品頁】">【典藏單位】</a>／【館藏號】</td>
+          <td class="lic" data-label="授權">【CC0／Public Domain／CC BY 4.0／待確認】</td>
+          <td data-label="展區">第一展廳</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="wall-note" style="margin-top:20px">圖版標示：【依各館要求的格式，例如「作品名。機構，城市，CC BY 4.0 @ 網址」；裁切者另註。】</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ttl">【展名】</div>
+    <p>【副標題】｜線上特展<br>【策展單位】<br>策展小組　【成員】</p>
+    <!-- 色票條：公開所用色票名稱，是博物館網站常見的「版權頁」細節（可選） -->
+  </div>
+</footer>
+
+<!-- 燈箱：任何帶 data-cap 的圖都會在此放大 -->
+<dialog id="lb" aria-label="放大圖版">
+  <button type="button" id="lb-close">關閉 ✕</button>
+  <img id="lb-img" alt="">
+  <p id="lb-cap"></p>
+</dialog>
+
+<script>
+window.EXHIBIT = {
+  replies: {
+    yes: "【回覆：肯定判斷，並追問依據。】",
+    no: "【回覆：承認外觀上合理，並指出差異從何而來。】",
+    unsure: "【回覆：保留判斷是適切的起點，本展要回答的正是這個。】"
+  },
+  scenes: {
+    s1: { cat: "D1", img: "detail-01.jpg", title: "【情節一】", src: "【出處】｜【年代】", text: "【原文引句】", note: "【說明】" },
+    s2: { cat: "D2", img: "detail-02.jpg", title: "【情節二】", src: "出處待核", text: "【原文引句】", note: "【說明】" }
+  }
+};
+</script>
+<!-- 單檔發布：把 exhibition.js 整份貼進另一個 <script>；多檔發布：<script src="exhibition.js"></script> -->
+<script>
+/* ← 貼入 assets/exhibition.js */
+</script>
+</body>
+</html>
